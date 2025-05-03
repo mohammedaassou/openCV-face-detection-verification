@@ -1,0 +1,33 @@
+# Ignore Python bytecode files
+*.pyc
+*.pyo
+__pycache__/
+
+# Ignore virtual environment directories
+venv/
+env/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE/Editor specific files
+.idea/
+.vscode/
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore package distribution files
+*.egg
+*.egg-info/
+dist/
+build/
+*.tar.gz
+
+# Ignore other common files
+*.log
+*.sqlite3
+*.db
+*.bak
+
